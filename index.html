@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Michael Anderson — Professor of Political Science</title>
+    <meta name="description" content="Dr. Michael Anderson — Professor of Political Science & Global Studies">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Progress Bar -->
+    <div id="progress-bar"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <div class="nav-logo">Dr. Michael Anderson</div>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#publications">Publications</a></li>
+                    <li><a href="#cv">CV</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="dark-toggle" id="darkToggle" onclick="toggleDarkMode()" title="Toggle dark mode">🌙</button>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home">
+        <div class="hero-inner">
+            <div class="hero-image">
+                <img src="https://minio.la.utexas.edu/colaweb-prod/person_files/0/2139/michael_anderson.jpg" alt="Dr. Michael Anderson">
+            </div>
+            <div class="hero-text">
+                <h1>Dr. Michael Anderson</h1>
+                <p class="hero-title">Professor of Political Science & Global Studies</p>
+                <p class="hero-institution">International Institute for Social Research</p>
+                <p class="hero-bio">Researching nationalism, migration, democracy, and institutional development in comparative political systems.</p>
+                <div class="hero-social">
+                    <a href="https://linkedin.com/in/michaelanderson" target="_blank" title="LinkedIn">in</a>
+                    <a href="https://scholar.google.com/" target="_blank" title="Google Scholar">G</a>
+                    <a href="https://youtube.com/" target="_blank" title="YouTube">▶</a>
+                    <a href="https://x.com/m_anderson" target="_blank" title="X/Twitter">𝕏</a>
+                    <a href="mailto:m.anderson@iisr.edu" title="Email">✉</a>
+                </div>
+                <div class="hero-actions">
+                    <a href="#publications" class="btn-outline">View Publications</a>
+                    <a href="Michael_Anderson_CV.pdf" download class="btn-outline">Download CV</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Bio Section -->
+    <section id="about" class="reveal">
+        <div class="section-inner">
+            <h2 class="section-heading">Bio</h2>
+            <div class="about-grid">
+                <div class="about-body">
+                    <p>I am a political scientist and researcher focusing on comparative politics, migration studies, state formation, and ethnic relations. My work combines historical analysis, quantitative methods, and interdisciplinary approaches to understand how societies evolve over time.</p>
+                    <p>Over the last 18 years, I have taught and conducted research across Europe and North America, publishing articles and books on nationalism, democracy, and institutional development.</p>
+                    <p>I joined the International Institute for Social Research in 2015. Previously, I taught at Princeton University and at the University of California Los Angeles. Before moving to the United States, I was founding director of two interdisciplinary research institutes in Europe.</p>
+                    <div class="about-buttons">
+                        <a href="Michael_Anderson_CV.pdf" download class="btn-outline">Download CV</a>
+                        <a href="#" class="btn-outline">2021 Interview</a>
+                        <a href="#" class="btn-outline">2023 Interview</a>
+                    </div>
+                </div>
+                <div class="about-interests">
+                    <h3>Research Interests</h3>
+                    <ul>
+                        <li>Comparative Politics</li>
+                        <li>Nationalism</li>
+                        <li>Migration Studies</li>
+                        <li>State Formation</li>
+                        <li>Political Sociology</li>
+                        <li>Democracy & Institutions</li>
+                        <li>Ethnic Relations</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications" class="reveal">
+        <div class="section-inner">
+            <h2 class="section-heading">Recent publications</h2>
+
+            <!-- Publication 1 -->
+            <div class="pub-item">
+                <div class="pub-body">
+                    <h3 class="pub-title">DEMOCRACY AND NATIONAL IDENTITY. A comparative study on nationalism and democratic development</h3>
+                    <p class="pub-meta">(2025)</p>
+                    <p class="pub-desc">A comparative study on nationalism and democratic development across emerging states. This research examines the relationship between national identity formation and democratic consolidation in post-colonial societies, drawing on historical data spanning three continents and two centuries.</p>
+                    <a href="#" class="pub-link">Read the article here</a>
+                </div>
+                <div class="pub-image">
+                    <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?w=400&h=300&fit=crop" alt="Democracy and National Identity">
+                </div>
+            </div>
+            <hr class="pub-divider">
+
+            <!-- Publication 2 -->
+            <div class="pub-item">
+                <div class="pub-body">
+                    <h3 class="pub-title">BORDERS AND MIGRATION. An analysis of migration systems and border policies in modern societies</h3>
+                    <p class="pub-meta">(2023)</p>
+                    <p class="pub-desc">An analysis of migration systems and border policies in modern societies. Using new methods and large-scale datasets, this study traces migration patterns across 120 countries over the past century, identifying structural factors that shape movement and settlement.</p>
+                    <a href="#" class="pub-link">Read the article here</a>
+                </div>
+                <div class="pub-image">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&h=300&fit=crop" alt="Borders and Migration">
+                </div>
+            </div>
+            <hr class="pub-divider">
+
+            <!-- Publication 3 -->
+            <div class="pub-item">
+                <div class="pub-body">
+                    <h3 class="pub-title">POLITICAL INSTITUTIONS IN TRANSITION. Research on institutional transformation in post-colonial nations</h3>
+                    <p class="pub-meta">(2021)</p>
+                    <p class="pub-desc">Research on institutional transformation in post-colonial nations across Africa and Asia. This book examines how colonial legacies shape the development of democratic institutions, drawing on case studies from twelve countries and five decades of political history.</p>
+                    <ul class="pub-links-list">
+                        <li>Buy the book on <a href="#">Amazon</a></li>
+                        <li>Read the introduction <a href="#">here</a></li>
+                        <li>Watch a book talk at <a href="#">Columbia University</a></li>
+                        <li>Read an interview in the <a href="#">Washington Post here</a></li>
+                    </ul>
+                </div>
+                <div class="pub-image">
+                    <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400&h=300&fit=crop" alt="Political Institutions in Transition">
+                </div>
+            </div>
+            <hr class="pub-divider">
+
+            <div class="view-all-wrap">
+                <a href="#" class="btn-outline">View All Publications</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV Section -->
+    <section id="cv" class="reveal">
+        <div class="section-inner">
+            <h2 class="section-heading">Curriculum Vitae</h2>
+            <div class="cv-grid">
+                <div class="cv-left">
+                    <p>Download my full curriculum vitae including research experience, publications, teaching positions and academic achievements spanning 18 years across Europe and North America.</p>
+                    <div class="cv-stats">
+                        <div class="cv-stat">
+                            <span class="stat-num">18+</span>
+                            <span class="stat-label">Years of Research</span>
+                        </div>
+                        <div class="cv-stat">
+                            <span class="stat-num">3+</span>
+                            <span class="stat-label">Books Published</span>
+                        </div>
+                        <div class="cv-stat">
+                            <span class="stat-num">20+</span>
+                            <span class="stat-label">Articles</span>
+                        </div>
+                        <div class="cv-stat">
+                            <span class="stat-num">2</span>
+                            <span class="stat-label">Continents</span>
+                        </div>
+                    </div>
+                    <div class="cv-actions">
+                        <a href="Michael_Anderson_CV.pdf" download class="btn-outline">↓ Download CV</a>
+                        <button class="btn-outline" onclick="window.print()">🖨 Print CV</button>
+                    </div>
+                </div>
+                <div class="cv-right">
+                    <div class="cv-block">
+                        <h4>Education</h4>
+                        <div class="cv-entry">
+                            <span class="cv-yr">1999</span>
+                            <div>
+                                <strong>PhD — Political Science</strong>
+                                <p>Columbia University, New York</p>
+                            </div>
+                        </div>
+                        <div class="cv-entry">
+                            <span class="cv-yr">1995</span>
+                            <div>
+                                <strong>MA — Global Studies</strong>
+                                <p>University of Oxford, UK</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cv-block">
+                        <h4>Current Position</h4>
+                        <div class="cv-entry">
+                            <span class="cv-yr">2015–</span>
+                            <div>
+                                <strong>Professor of Political Science</strong>
+                                <p>International Institute for Social Research</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="reveal">
+        <div class="contact-inner">
+            <div class="contact-left">
+                <h2>Contact<br>Information</h2>
+                <div class="contact-dept">
+                    <p>Department of Political Science</p>
+                    <p>International Institute for Social Research</p>
+                </div>
+                <div class="contact-address">
+                    <p>606 West 122nd Street</p>
+                    <p>New York, NY 10027</p>
+                </div>
+                <div class="contact-social-icons">
+                    <a href="https://linkedin.com/in/michaelanderson" target="_blank" title="LinkedIn">in</a>
+                    <a href="https://scholar.google.com/" target="_blank" title="Google Scholar">G</a>
+                    <a href="https://youtube.com/" target="_blank" title="YouTube">▶</a>
+                    <a href="https://x.com/m_anderson" target="_blank" title="X/Twitter">𝕏</a>
+                </div>
+            </div>
+            <div class="contact-right">
+                <div class="contact-details">
+                    <div class="contact-row">
+                        <span class="contact-icon">✉</span>
+                        <span>m(dot)anderson(at)iisr(dot)edu</span>
+                        <button class="copy-btn" onclick="copyEmail()">Copy</button>
+                    </div>
+                    <div class="contact-row">
+                        <span class="contact-icon">📞</span>
+                        <span>+1 (212) 555-3819</span>
+                    </div>
+                    <div class="contact-row">
+                        <span class="contact-icon">🏢</span>
+                        <span>Office 601C — Knox Hall</span>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send a Message</h3>
+                    <input type="text" placeholder="Your Name">
+                    <input type="email" placeholder="Your Email">
+                    <input type="text" placeholder="Subject">
+                    <textarea placeholder="Your Message"></textarea>
+                    <button class="btn-brown">Send Message</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-left">
+                <h3>Dr. Michael Anderson</h3>
+                <p>Professor of Political Science & Global Studies</p>
+                <p>International Institute for Social Research, New York</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#publications">Publications</a>
+                <a href="#cv">CV</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Dr. Michael Anderson. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll Buttons -->
+    <button class="scroll-btn scroll-top" id="scrollTopBtn" onclick="scrollToTop()" title="Back to top">↑</button>
+    <button class="scroll-btn scroll-bottom" id="scrollBottomBtn" onclick="scrollToBottom()" title="Go to bottom">↓</button>
+
+    <script>
+        // Progress Bar
+        window.addEventListener('scroll', function() {
+            var winScroll = document.documentElement.scrollTop;
+            var height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            document.getElementById('progress-bar').style.width = (winScroll / height * 100) + '%';
+        });
+
+        // Sticky Nav
+        window.addEventListener('scroll', function() {
+            document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 60);
+        });
+
+        // Active Nav
+        window.addEventListener('scroll', function() {
+            var sections = document.querySelectorAll('section[id]');
+            sections.forEach(function(sec) {
+                var top = sec.offsetTop - 100;
+                var bottom = top + sec.offsetHeight;
+                var link = document.querySelector('.nav-links a[href="#' + sec.id + '"]');
+                if (link) link.classList.toggle('active', window.scrollY >= top && window.scrollY < bottom);
+            });
+        });
+
+        // Hamburger
+        function toggleMenu() {
+            document.querySelector('.nav-links').classList.toggle('open');
+        }
+
+        // Scroll Reveal
+        window.addEventListener('scroll', function() {
+            document.querySelectorAll('.reveal').forEach(function(el) {
+                if (el.getBoundingClientRect().top < window.innerHeight - 80) el.classList.add('active');
+            });
+        });
+
+        // Scroll Buttons
+        var atBottom = false;
+        window.addEventListener('scroll', function() {
+            var scrollTopBtn = document.getElementById('scrollTopBtn');
+            var scrollBottomBtn = document.getElementById('scrollBottomBtn');
+            var maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+            scrollTopBtn.classList.toggle('visible', window.scrollY > 300);
+            atBottom = window.scrollY > maxScroll - 50;
+            scrollBottomBtn.innerHTML = atBottom ? '↑' : '↓';
+            scrollBottomBtn.title = atBottom ? 'Back to top' : 'Go to bottom';
+        });
+
+        function scrollToTop() { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+        function scrollToBottom() {
+            if (atBottom) { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+            else { window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' }); }
+        }
+
+        // Dark Mode
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark-mode');
+            document.getElementById('darkToggle').textContent = document.body.classList.contains('dark-mode') ? '☀️' : '🌙';
+            localStorage.setItem('darkMode', document.body.classList.contains('dark-mode'));
+        }
+        if (localStorage.getItem('darkMode') === 'true') {
+            document.body.classList.add('dark-mode');
+            document.getElementById('darkToggle').textContent = '☀️';
+        }
+
+        // Copy Email
+        function copyEmail() {
+            navigator.clipboard.writeText('m.anderson@iisr.edu');
+            var btn = document.querySelector('.copy-btn');
+            btn.textContent = '✓ Copied!';
+            setTimeout(function() { btn.textContent = 'Copy'; }, 2000);
+        }
+    </script>
+
+</body>
+</html>
